@@ -1,0 +1,1 @@
+Questa è una prova per la repository Git.
